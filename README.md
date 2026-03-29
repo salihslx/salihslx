@@ -28,10 +28,3 @@
 ![](https://img.shields.io/badge/Tools-GitHub-informational?style=flat&logo=GitHub&color=181717)
 
 
-<b> 📈 GitHub Stats <b/>
-
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=salihslx)](https://github.com/salihslx)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=salihslx&layout=compact)](https://github.com/salihslx)
-
-
