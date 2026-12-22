@@ -93,6 +93,15 @@ Building intelligent applications and scalable software solutions.
 ![](https://img.shields.io/badge/Responsive_Design-1572B6?style=flat)
 ![](https://img.shields.io/badge/Performance_Optimization-228B22?style=flat)
 
+### E-commerce Development
+
+![](https://img.shields.io/badge/Shopify-7AB55C?style=flat&logo=shopify&logoColor=white)
+![](https://img.shields.io/badge/Liquid-7AB55C?style=flat&logo=shopify&logoColor=white)
+![](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white)
+![](https://img.shields.io/badge/Payment_Integration-00897B?style=flat)
+![](https://img.shields.io/badge/Shopify_Theme_Development-96BF48?style=flat&logo=shopify&logoColor=white)
+![](https://img.shields.io/badge/Ecommerce_API_Integration-4169E1?style=flat)
+
 ---
 
 ## Projects
