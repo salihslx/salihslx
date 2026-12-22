@@ -1,4 +1,17 @@
 
+
+<div align="center">
+
+# SALIH A
+
+### AI Engineer | Full Stack Developer
+
+Building intelligent applications and scalable software solutions.
+
+</div>
+
+---
+
 ## Technical Skills
 
 ### Programming Languages
@@ -27,10 +40,10 @@
 ![](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
 ![](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![](https://img.shields.io/badge/REST_API-009688?style=flat&logo=fastapi&logoColor=white)
+![](https://img.shields.io/badge/REST_API-009688?style=flat)
 ![](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
 
-### AI Engineering 
+### AI Engineering & Generative AI
 
 ![](https://img.shields.io/badge/Generative_AI-412991?style=flat&logo=openai&logoColor=white)
 ![](https://img.shields.io/badge/LLMs-412991?style=flat&logo=openai&logoColor=white)
@@ -41,7 +54,7 @@
 ![](https://img.shields.io/badge/LlamaIndex-6B46C1?style=flat)
 ![](https://img.shields.io/badge/AI_Integration-FF6F00?style=flat)
 
-### 🗄️ Databases & Backend Services
+### Databases & Backend Services
 
 ![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -50,7 +63,7 @@
 ![](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 
-###  Cloud & Deployment
+### Cloud & Deployment
 
 ![](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 ![](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
@@ -60,7 +73,7 @@
 ![](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-###  Development Tools & Version Control
+### Development Tools & Version Control
 
 ![](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -71,4 +84,44 @@
 ![](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 ![](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
 
+### Software Engineering
+
+![](https://img.shields.io/badge/API_Development-009688?style=flat)
+![](https://img.shields.io/badge/Authentication-4B0082?style=flat)
+![](https://img.shields.io/badge/Database_Design-4169E1?style=flat)
+![](https://img.shields.io/badge/System_Design-555555?style=flat)
+![](https://img.shields.io/badge/Responsive_Design-1572B6?style=flat)
+![](https://img.shields.io/badge/Performance_Optimization-228B22?style=flat)
+
+---
+
+## Projects
+
+- Web Applications
+- AI-Powered Applications
+- Full Stack Solutions
+
+---
+
+## GitHub Statistics & Analytics
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=salihslx&show_icons=true&hide_border=true" />
+
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salihslx&layout=compact&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=salihslx&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+**AI Engineer | Full Stack Developer**
+
+[GitHub](https://github.com/salihslx)
+
+</div>
 
